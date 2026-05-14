@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>RangaJewellery</AssemblyName>
+    <RootNamespace>RangaJewellery.UI</RootNamespace>
+    <StartupObject>RangaJewellery.UI.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Resources\1000737576.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\1000737576.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
+    <PackageReference Include="EPPlus" Version="7.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RangaJewellery.Models\RangaJewellery.Models.csproj" />
+    <ProjectReference Include="..\RangaJewellery.DAL\RangaJewellery.DAL.csproj" />
+    <ProjectReference Include="..\RangaJewellery.BLL\RangaJewellery.BLL.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="App.config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

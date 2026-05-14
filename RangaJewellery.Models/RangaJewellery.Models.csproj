@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>RangaJewellery.Models</AssemblyName>
+    <RootNamespace>RangaJewellery.Models</RootNamespace>
+  </PropertyGroup>
+</Project>
